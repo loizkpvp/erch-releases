@@ -1,0 +1,11 @@
+{
+  "version": "0.2.50",
+  "notes": "",
+  "pub_date": "2026-12-09T23:33:45Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkVGUlQ0TXZ6ZEZsUWdGMVpFcmJIaFM5bUlIM2VZZVNNdFovbXhYWGhLNmN5dXdGdXVhVi82YTJRQlArenFmdmVpNWsyREhCbXUxOGxONVNzek1VbHY1ekdNZ1lwcHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU5MTk1CWZpbGU6RXJjaF8wLjIuNTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi41MAoxRlgwb3E3Q29tRXZZY2dVc0dkOHhPL2xCcWYwSUlZVTh6a3VQQVBOZzYyb1VRWWtWcE1yKzVKbFJPYzZmTXNQWlQxYXhjZ2YxdHZlM3pEdllocXVCUT09Cg==",
+      "url": "https://github.com/loizkpvp/erch-releases/releases/download/v0.2.50/Erch_0.2.50_x64-setup.exe"
+    }
+  }
+}
